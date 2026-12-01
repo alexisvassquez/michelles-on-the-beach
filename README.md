@@ -96,7 +96,7 @@ composer lint       # report problems
 composer lint:fix   # auto-fix what it can
 ```
 
-LocalWP doesn't put PHP or Composer on your PATH. See [CLAUDE.md](CLAUDE.md#environment) for how to call Local's bundled binaries directly.
+LocalWP comes with its own PHP and Composer but doesn't make them available in a regular terminal, so typing `composer` there won't work. Instead, right-click the site in Local, choose **Open site shell**, change into this theme's folder, and run the commands from there. (To run them from a regular terminal instead, see [CLAUDE.md](CLAUDE.md#environment) for the full paths to Local's copies.)
 
 ## Deployment
 
