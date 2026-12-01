@@ -39,6 +39,8 @@ This repo lives at `wp-content/michelles/michelles-on-the-beach/`; WordPress loa
 
 ## Design (from the approved mockup)
 
+Mockups live in `docs/mockups/` (home page: `Mahogany-Home.dc.html`). Keep them out of `templates/` — WordPress loads every `.html` there as a page template.
+
 - Fonts: "Big Shoulders Display" 800 (headings, uppercase), "Instrument Serif" (italic accents, dish names), "DM Sans" (body). Self-hosted woff2 in `assets/fonts/` (Latin subset only), registered via theme.json fontFace. Only these weights exist: Big Shoulders 800; Instrument Serif 400 normal/italic; DM Sans 400–700 variable — don't use other weights. Headings and body are set globally in theme.json `styles`; apply Instrument Serif per block (preset slug `instrument-serif`).
 - Palette:
   - maroon `#6E1F2A` — buttons, bands, rules, accent text on light backgrounds
@@ -46,8 +48,9 @@ This repo lives at `wp-content/michelles/michelles-on-the-beach/`; WordPress loa
   - ink `#150E0D` / ink-2 `#1F1514` — hero, carousel, footer
   - ivory `#F7F1EA`, cream `#FBF7F2`, white `#FFFFFF` — light sections, header
   - text-dark `#241614`, body-dark `#4A3A35`, muted-dark `#6B5A52`
-  - text-light `#F3E9DF`, muted-light `#B3A398`, rose-gold `#D9A47E` (accent on dark)
-  - Preset slugs reuse the parent's names so parent templates/patterns stay colored: `base`=cream, `contrast`=text-dark, `accent-1`=rose-gold, `accent-2`=ivory, `accent-3`=maroon, `accent-4`=muted-dark, `accent-5`=white, `accent-6`=muted-light. The rest use their own slugs (`mahogany`, `ink`, `ink-2`, `body-dark`, `text-light`).
+  - text-light `#F3E9DF`, text-soft `#D6C9BE` (body copy on dark), muted-light `#B3A398`, rose-gold `#D9A47E` (accent on dark)
+  - rule-light `#E3D7CB` / rule-dark `#3A2A27` — hairline borders on light / dark sections
+  - Preset slugs reuse the parent's names so parent templates/patterns stay colored: `base`=cream, `contrast`=text-dark, `accent-1`=rose-gold, `accent-2`=ivory, `accent-3`=maroon, `accent-4`=muted-dark, `accent-5`=white, `accent-6`=muted-light. The rest use their own slugs (`mahogany`, `ink`, `ink-2`, `body-dark`, `text-light`, `text-soft`, `rule-light`, `rule-dark`).
 - Rhythm: alternate light and dark sections; 1280px max content width.
 
 ## Pages

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Michelle's on the Beach — Menu (maroon &amp; mahogany)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+body{margin:0;background:#F7F1EA}
+a{color:#6E1F2A}a:hover{color:#4A2621}
+</style>
+</helmet>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #241614; background: #F7F1EA; min-height: 100vh">
+
+<header style="background: #FBF7F2; border-bottom: 1px solid #E3D7CB">
+<div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="Mahogany-Home.dc.html" style="text-decoration: none; color: #241614; display: flex; flex-direction: column; gap: 2px; padding: 4px 0">
+<span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1">Michelle's</span>
+<span style="font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: {{maroon}}">on the Beach</span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase">
+<a href="Mahogany-Menu.dc.html" aria-current="page" style="color: {{maroon}}; text-decoration: none; padding: 13px 0; border-bottom: 2px solid {{maroon}}">Menu</a>
+<a href="About.dc.html" style="color: #241614; text-decoration: none; padding: 13px 0">About</a>
+<a href="Gallery.dc.html" style="color: #241614; text-decoration: none; padding: 13px 0">Gallery</a>
+<a href="Contact.dc.html" style="color: #241614; text-decoration: none; padding: 13px 0">Contact</a>
+<a href="Contact.dc.html" style="color: #F3E9DF; background: {{maroon}}; text-decoration: none; padding: 13px 22px; font-weight: 600">Reserve</a>
+</nav>
+</div>
+</header>
+
+<section aria-label="Menu intro" style="background: #F7F1EA; border-bottom: 1px solid #E3D7CB">
+<div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px 56px; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.32em; text-transform: uppercase; color: {{maroon}}">Steak · Seafood · Bar</p>
+<h1 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: clamp(64px, 10vw, 140px); line-height: 0.9; text-transform: uppercase">The menu</h1>
+<nav aria-label="Menu sections" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<a href="#raw-bar" style="color: #241614; border: 1px solid #CDBDB0; text-decoration: none; padding: 12px 20px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">Raw bar</a>
+<a href="#steaks" style="color: #F3E9DF; background: {{maroon}}; border: 1px solid {{maroon}}; text-decoration: none; padding: 12px 20px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">Prime steaks</a>
+<a href="#seafood" style="color: #241614; border: 1px solid #CDBDB0; text-decoration: none; padding: 12px 20px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">Lobster &amp; seafood</a>
+<a href="#sides" style="color: #241614; border: 1px solid #CDBDB0; text-decoration: none; padding: 12px 20px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">Starters &amp; sides</a>
+<a href="#bar" style="color: #241614; border: 1px solid #CDBDB0; text-decoration: none; padding: 12px 20px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">Cocktails &amp; wine</a>
+<a href="#" style="margin-left: auto; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; padding: 12px 0; color: {{maroon}}; text-underline-offset: 6px">Download PDF menu</a>
+</nav>
+</div>
+</section>
+
+<section id="raw-bar" aria-label="Raw bar" style="background: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-start">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 52px; text-transform: uppercase; line-height: 1">Raw bar</h2>
+<p style="margin: 0; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 22px; color: {{maroon}}">on ice, from the bar</p>
+<div style="height: 300px; background: #EADFD4; border: 1px solid #E3D7CB; display: flex; align-items: center; justify-content: center; color: #5E4D46; font-size: 14px">Photo: seafood tower</div>
+</div>
+<div style="flex: 1.4 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<sc-for list="{{rawBar}}" as="it" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 26px">{{it.name}}</h3>
+<span aria-hidden="true" style="flex: 1 1 auto; border-bottom: 1px dotted #C9B9AC; transform: translateY(-6px)"></span>
+<span style="font-size: 16px; color: {{maroon}}; white-space: nowrap; font-weight: 500">{{it.price}}</span>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #6B5A52">{{it.desc}}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="steaks" aria-label="USDA Prime steaks" style="background: #4A2621; color: #F3E9DF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 48px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.32em; text-transform: uppercase; color: #ECC3A3">USDA Prime</p>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: clamp(52px, 7vw, 88px); text-transform: uppercase; line-height: 0.95">The steaks</h2>
+</div>
+<p style="margin: 0; max-width: 440px; font-size: 16px; line-height: 1.65; color: #E3D6CB">[How the steaks are sourced, aged and cooked — e.g. broiler temp, seasoning, butter.]</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<sc-for list="{{steaks}}" as="s" hint-placeholder-count="5">
+<article style="flex: 1 1 220px; background: #FBF7F2; color: #241614; border-top: 3px solid {{maroon}}; padding: 28px 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #6B5A52">{{s.oz}}</span>
+<h3 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 30px; line-height: 1.1">{{s.name}}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #6B5A52; flex: 1 1 auto">[Short note on the cut]</p>
+<span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 600; font-size: 26px; color: {{maroon}}">[$00]</span>
+</article>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 40px; padding-top: 24px; border-top: 1px solid #6A3E37; font-size: 15px; color: #E3D6CB">
+<span style="font-size: 12px; letter-spacing: 0.28em; text-transform: uppercase; color: #ECC3A3; padding-top: 2px">Make it surf &amp; turf</span>
+<span>Add lobster tail [$00]</span><span>Add snow crab [$00]</span><span>Add [topping] [$00]</span><span>[Sauce options]</span>
+</div>
+</div>
+</section>
+
+<section id="seafood" aria-label="Lobster and seafood" style="background: #F7F1EA">
+<div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.32em; text-transform: uppercase; color: {{maroon}}">From the water</p>
+<h2 style="margin: 0; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: clamp(52px, 7vw, 88px); text-transform: uppercase; line-height: 0.95">Lobster &amp; seafood</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<article style="flex: 1 1 480px; background: {{maroon}}; color: #F3E9DF; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 220px; min-height: 280px; background: #EADFD4; display: flex; align-items: center; justify-content: center; color: #5E4D46; font-size: 14px">Photo: whole lobster</div>
+<div style="flex: 1 1 240px; padding: 32px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<h3 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 36px">Whole lobster</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #F0E2D8">[Size range, preparation options]</p>
+<span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 600; font-size: 24px">[Market price]</span>
+</div>
+</article>
+<article style="flex: 1 1 480px; background: {{maroon}}; color: #F3E9DF; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 220px; min-height: 280px; background: #EADFD4; display: flex; align-items: center; justify-content: center; color: #5E4D46; font-size: 14px">Photo: snow crab legs</div>
+<div style="flex: 1 1 240px; padding: 32px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<h3 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 36px">Snow crab legs</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #F0E2D8">[By the pound / cluster, served with drawn butter]</p>
+<span style="font-family: 'Big Shoulders Display', sans-serif; font-weight: 600; font-size: 24px">[Market price]</span>
+</div>
+</article>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 26px 80px">
+<sc-for list="{{seafood}}" as="it" hint-placeholder-count="4">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 26px">{{it.name}}</h3>
+<span aria-hidden="true" style="flex: 1 1 auto; border-bottom: 1px dotted #C9B9AC; transform: translateY(-6px)"></span>
+<span style="font-size: 16px; color: {{maroon}}; white-space: nowrap; font-weight: 500">{{it.price}}</span>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #6B5A52">{{it.desc}}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="sides" aria-label="Starters and sides" style="background: #1F1514; color: #F3E9DF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 64px 96px">
+<sc-for list="{{lists}}" as="l" hint-placeholder-count="2">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; padding-bottom: 14px; border-bottom: 2px solid {{maroon}}; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 40px; text-transform: uppercase">{{l.title}}</h2>
+<sc-for list="{{l.items}}" as="it" hint-placeholder-count="4">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 24px">{{it}}</h3>
+<span aria-hidden="true" style="flex: 1 1 auto; border-bottom: 1px dotted #5A4440; transform: translateY(-6px)"></span>
+<span style="font-size: 16px; color: #D9A47E">[$00]</span>
+</div>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section id="bar" aria-label="Cocktails and wine" style="background: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 64px 96px">
+<sc-for list="{{bar}}" as="l" hint-placeholder-count="2">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; padding-bottom: 14px; border-bottom: 2px solid {{maroon}}; font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; font-size: 40px; text-transform: uppercase">{{l.title}}</h2>
+<sc-for list="{{l.items}}" as="it" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: baseline; gap: 12px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 24px">{{it}}</h3>
+<span aria-hidden="true" style="flex: 1 1 auto; border-bottom: 1px dotted #C9B9AC; transform: translateY(-6px)"></span>
+<span style="font-size: 16px; color: {{maroon}}; font-weight: 500">[$00]</span>
+</div>
+<p style="margin: 0; font-size: 14px; color: #6B5A52">[Ingredients / region]</p>
+</div>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section aria-label="Notes and reservations" style="background: {{maroon}}; color: #F3E9DF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: center">
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #F0E2D8; max-width: 720px">[Raw / undercooked food advisory · allergy note · market price explanation]</p>
+<a href="Contact.dc.html" style="color: #150E0D; background: #F3E9DF; text-decoration: none; padding: 15px 28px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">Reserve a table</a>
+</div>
+</section>
+
+<footer style="background: #150E0D">
+<div style="max-width: 1280px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: #B3A398">
+<span>© Michelle's on the Beach</span>
+<span>[Street address, City] · [(000) 000-0000]</span>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"maroon":{"editor":"color","default":"#6E1F2A","options":["#6E1F2A","#7B2331","#5A1A22","#4A2621"]},"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+maroon: this.props.maroon ?? '#6E1F2A',
+rawBar: [
+{ name: 'Oysters', price: '[$00 / half dozen]', desc: '[Varieties, mignonette, cocktail sauce]' },
+{ name: 'Shrimp cocktail', price: '[$00]', desc: '[Count, sauce]' },
+{ name: 'Chilled snow crab', price: '[MP]', desc: '[Portion, sauce]' },
+{ name: 'Seafood tower', price: '[$00]', desc: '[What is on it, serves 2–4]' }
+],
+steaks: [
+{ name: 'Filet mignon', oz: '[00 oz]' },
+{ name: 'New York strip', oz: '[00 oz]' },
+{ name: 'Ribeye', oz: '[00 oz]' },
+{ name: 'Porterhouse', oz: '[00 oz]' },
+{ name: 'Tomahawk', oz: '[00 oz] · for two' }
+],
+seafood: [
+{ name: 'Lobster tail', price: '[$00]', desc: '[Size, broiled or grilled]' },
+{ name: 'Surf & turf', price: '[$00]', desc: '[Cut + lobster tail]' },
+{ name: '[Fresh catch]', price: '[MP]', desc: '[Preparation]' },
+{ name: '[Seafood entrée]', price: '[$00]', desc: '[Short description]' }
+],
+lists: [
+{ title: 'Starters', items: ['[Starter]', '[Starter]', '[Starter]', '[Salad]'] },
+{ title: 'Sides', items: ['[Potato side]', '[Vegetable side]', '[Mac & cheese / creamed spinach]', '[Side]'] }
+],
+bar: [
+{ title: 'Cocktails', items: ['[Signature cocktail]', '[Signature cocktail]', '[Classic]', '[Classic]'] },
+{ title: 'Wine by the glass', items: ['[Cabernet]', '[Red]', '[Chardonnay]', '[Sparkling]'] }
+]
+};
+}
+}
+</script>
+</body>
+</html>

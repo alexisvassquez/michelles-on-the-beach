@@ -15,8 +15,11 @@
 				{ "slug": "body-dark", "name": "Body Dark", "color": "#4A3A35" },
 				{ "slug": "accent-4", "name": "Muted Dark", "color": "#6B5A52" },
 				{ "slug": "text-light", "name": "Text Light", "color": "#F3E9DF" },
+				{ "slug": "text-soft", "name": "Text Soft", "color": "#D6C9BE" },
 				{ "slug": "accent-6", "name": "Muted Light", "color": "#B3A398" },
-				{ "slug": "accent-1", "name": "Rose Gold", "color": "#D9A47E" }
+				{ "slug": "accent-1", "name": "Rose Gold", "color": "#D9A47E" },
+				{ "slug": "rule-light", "name": "Rule Light", "color": "#E3D7CB" },
+				{ "slug": "rule-dark", "name": "Rule Dark", "color": "#3A2A27" }
 			]
 		},
 		"layout": {
@@ -93,7 +96,52 @@
 			"fontFamily": "var:preset|font-family|dm-sans",
 			"fontWeight": "400"
 		},
+		"blocks": {
+			"core/button": {
+				"variations": {
+					"outline": {
+						"spacing": {
+							"padding": {
+								"top": "calc(0.9375rem - 1px)",
+								"bottom": "calc(0.9375rem - 1px)",
+								"left": "calc(1.75rem - 1px)",
+								"right": "calc(1.75rem - 1px)"
+							}
+						}
+					}
+				}
+			}
+		},
 		"elements": {
+			"button": {
+				"border": {
+					"radius": "0"
+				},
+				"color": {
+					"background": "var:preset|color|accent-3",
+					"text": "var:preset|color|text-light"
+				},
+				"spacing": {
+					"padding": {
+						"top": "0.9375rem",
+						"bottom": "0.9375rem",
+						"left": "1.75rem",
+						"right": "1.75rem"
+					}
+				},
+				"typography": {
+					"fontSize": "0.875rem",
+					"fontWeight": "600",
+					"letterSpacing": "0.12em",
+					"textTransform": "uppercase"
+				},
+				":hover": {
+					"color": {
+						"background": "var:preset|color|mahogany",
+						"text": "var:preset|color|text-light"
+					}
+				}
+			},
 			"heading": {
 				"typography": {
 					"fontFamily": "var:preset|font-family|big-shoulders-display",

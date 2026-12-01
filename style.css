@@ -9,3 +9,239 @@ License:           GNU General Public License v2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain:       michelles-on-the-beach
 */
+
+/* ---------- Layout ---------- */
+
+/* Sections butt together; the footer sits flush under the last section. */
+.wp-site-blocks > footer {
+	margin-block-start: 0;
+}
+
+/* ---------- Type helpers ---------- */
+
+/* Small spaced capitals above section headings. */
+.michelles-eyebrow {
+	font-size: 0.8125rem;
+	letter-spacing: 0.32em;
+	text-transform: uppercase;
+}
+
+/* Field labels: hours, address, phone, footer column titles. */
+.michelles-label {
+	font-size: 0.75rem;
+	letter-spacing: 0.28em;
+	text-transform: uppercase;
+}
+
+/* Dish category on carousel cards. */
+.michelles-tag {
+	font-size: 0.6875rem;
+	letter-spacing: 0.24em;
+	text-transform: uppercase;
+}
+
+/* Instrument Serif headings (section titles, dish names). */
+.michelles-serif-heading {
+	font-family: var(--wp--preset--font-family--instrument-serif);
+	font-weight: 400;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+/* Italic serif accent inside a heading (second line of the hero and about headings). */
+.michelles-accent {
+	font-family: var(--wp--preset--font-family--instrument-serif);
+	font-style: italic;
+	font-weight: 400;
+	letter-spacing: 0;
+	text-transform: none;
+	color: var(--wp--preset--color--accent-1);
+}
+
+.michelles-accent.is-maroon {
+	color: var(--wp--preset--color--accent-3);
+}
+
+/* "See the cuts →" style links; the 12px padding gives a 44px touch target. */
+.michelles-more a {
+	display: inline-block;
+	padding: 0.75rem 0;
+	color: inherit;
+	font-size: 0.875rem;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	text-decoration: underline;
+	text-underline-offset: 6px;
+}
+
+.michelles-footer-links a {
+	color: inherit;
+}
+
+.michelles-footer-links a:hover {
+	color: var(--wp--preset--color--text-light);
+}
+
+/* ---------- Site title lockup ---------- */
+
+.is-style-lockup a {
+	display: inline-block;
+	padding: 0.25rem 0;
+	color: inherit;
+	text-decoration: none;
+}
+
+.michelles-lockup__main {
+	display: block;
+	font-family: var(--wp--preset--font-family--big-shoulders-display);
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	line-height: 1;
+	text-transform: uppercase;
+}
+
+.michelles-lockup__sub {
+	display: block;
+	margin-top: 2px;
+	font-family: var(--wp--preset--font-family--dm-sans);
+	font-size: 0.6875rem;
+	font-weight: 400;
+	letter-spacing: 0.32em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--accent-3);
+}
+
+.is-style-lockup.is-on-dark .michelles-lockup__sub {
+	color: var(--wp--preset--color--accent-1);
+}
+
+.michelles-copyright {
+	font-family: inherit;
+	font-weight: 400;
+	letter-spacing: normal;
+	text-transform: none;
+}
+
+/* ---------- Header ---------- */
+
+.michelles-nav .wp-block-navigation-item__content {
+	padding-block: 0.8125rem;
+}
+
+/* ---------- Hero ---------- */
+
+/*
+ * Ink base under the cover overlay keeps the section dark before a photo is
+ * added; the maroon rule closes the section as in the mockup.
+ */
+.michelles-hero {
+	background-color: var(--wp--preset--color--ink-2);
+	border-bottom: 3px solid var(--wp--preset--color--accent-3);
+}
+
+/* Bottom-left content position shrinks the inner container; keep it full width so the text lines up with the 1280px column. */
+/* Doubled class outranks core's .has-custom-content-position.is-position-* rule (5 classes). */
+.wp-block-cover.michelles-hero.michelles-hero.has-custom-content-position > .wp-block-cover__inner-container {
+	width: 100%;
+}
+
+/* ---------- Photo slots ---------- */
+
+/* Dark placeholder box until a photo is added to the Cover block. */
+.michelles-photo {
+	background-color: var(--wp--preset--color--ink-2);
+	border: 1px solid var(--wp--preset--color--rule-dark);
+}
+
+.michelles-photo--light {
+	background-color: var(--wp--preset--color--accent-2);
+	border-color: var(--wp--preset--color--rule-light);
+}
+
+/* ---------- Hours / location / phone strip ---------- */
+
+.michelles-visit .wp-block-column {
+	padding-block: 2.25rem;
+}
+
+.michelles-visit .wp-block-column a {
+	color: inherit;
+}
+
+@media (min-width: 782px) {
+	.michelles-visit .wp-block-column + .wp-block-column {
+		padding-left: 2rem;
+		border-left: 1px solid var(--wp--preset--color--rule-light);
+	}
+}
+
+@media (max-width: 781px) {
+	.michelles-visit .wp-block-column + .wp-block-column {
+		border-top: 1px solid var(--wp--preset--color--rule-light);
+	}
+}
+
+/* ---------- House favorites carousel ---------- */
+
+.michelles-carousel h2 {
+	margin: 0;
+}
+
+.michelles-carousel__controls {
+	display: flex;
+	gap: 0.75rem;
+}
+
+.michelles-carousel__btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 52px;
+	height: 52px;
+	padding: 0;
+	color: var(--wp--preset--color--text-light);
+	background: transparent;
+	border: 1px solid color-mix(in srgb, var(--wp--preset--color--accent-3) 60%, var(--wp--preset--color--text-light) 15%);
+	cursor: pointer;
+}
+
+.michelles-carousel__btn.is-primary,
+.michelles-carousel__btn:hover {
+	background: var(--wp--preset--color--accent-3);
+	border-color: var(--wp--preset--color--accent-3);
+}
+
+.michelles-carousel__btn:focus-visible,
+.michelles-carousel__track:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent-1);
+	outline-offset: 2px;
+}
+
+.michelles-carousel__track {
+	overflow-x: auto;
+	padding-bottom: 0.75rem;
+	scroll-snap-type: x mandatory;
+	scrollbar-width: none;
+}
+
+.michelles-carousel__track::-webkit-scrollbar {
+	display: none;
+}
+
+.michelles-carousel__track > .michelles-dish {
+	flex: 0 0 min(380px, 82%);
+	scroll-snap-align: start;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.michelles-carousel__track {
+		scroll-behavior: smooth;
+	}
+}
+
+/* ---------- Buttons ---------- */
+
+.michelles-btn-light .wp-block-button__link:hover {
+	color: var(--wp--preset--color--ink);
+	background-color: var(--wp--preset--color--accent-5);
+}
