@@ -1,5 +1,27 @@
+# Dependencies
 vendor/
 node_modules/
+
+# Claude Code (personal, not shared)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Environment / secrets
+.env
+.env.*
+*.sql
+*.sql.gz
+
+# Tooling caches
+.phpcs-cache
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
 .DS_Store
 Thumbs.db
-*.log
+desktop.ini
