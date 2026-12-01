@@ -14,7 +14,7 @@
         }
     },
     "scripts": {
-        "lint": "phpcs",
-        "lint:fix": "phpcbf"
+        "lint": "@php vendor/squizlabs/php_codesniffer/bin/phpcs",
+        "lint:fix": "@php vendor/squizlabs/php_codesniffer/bin/phpcbf"
     }
 }

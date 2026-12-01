@@ -11,6 +11,14 @@ Run these checks from the repo root and report a pass/fail list. Do not modify f
 3. **Debug leftovers**: search for `var_dump(`, `print_r(`, `error_log(`, `die(`, `dd(`, `console.log(`, and `debugger`.
 4. **Child-theme header**: confirm `style.css` still contains `Template: twentytwentyfive` and bump-worthy changes have a new `Version:`.
 5. **theme.json validity**: confirm it parses as JSON.
-6. **PHP syntax**: PHP is not on PATH here. Tell the user to run `php -l` on changed `.php` files from Local's "Open site shell" (list the exact files), or run it yourself if `php` is available.
+6. **PHP syntax and coding standards**: PHP isn't on PATH; use Local's bundled binaries (PowerShell):
+   ```powershell
+   $php = "$env:APPDATA/Local/lightning-services/php-8.2.29+0/bin/win64/php.exe"
+   $ext = "$env:APPDATA/Local/lightning-services/php-8.2.29+0/bin/win64/ext"
+   $composer = "$env:LOCALAPPDATA/Programs/Local/resources/extraResources/bin/composer/composer.phar"
+   ```
+   - Run `& $php -l <file>` on every `.php` file in the theme (excluding `vendor/`).
+   - Run `& $php -d extension_dir="$ext" -d extension=openssl -d extension=mbstring -d extension=curl -d extension=zip $composer lint`. If `vendor/` is missing, run the same command with `install` first.
+   - If `php.exe` isn't found, the site's PHP version changed in Local: check `$env:APPDATA/Local/lightning-services/` for the current `php-*` folder and tell the user to update this skill and CLAUDE.md.
 
 End with a reminder: Site Editor changes live in the database, so confirm whether the push should include the database or files only.
