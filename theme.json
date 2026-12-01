@@ -1,0 +1,112 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Cream", "color": "#FBF7F2" },
+				{ "slug": "accent-2", "name": "Ivory", "color": "#F7F1EA" },
+				{ "slug": "accent-5", "name": "White", "color": "#FFFFFF" },
+				{ "slug": "accent-3", "name": "Maroon", "color": "#6E1F2A" },
+				{ "slug": "mahogany", "name": "Mahogany", "color": "#4A2621" },
+				{ "slug": "ink", "name": "Ink", "color": "#150E0D" },
+				{ "slug": "ink-2", "name": "Ink 2", "color": "#1F1514" },
+				{ "slug": "contrast", "name": "Text Dark", "color": "#241614" },
+				{ "slug": "body-dark", "name": "Body Dark", "color": "#4A3A35" },
+				{ "slug": "accent-4", "name": "Muted Dark", "color": "#6B5A52" },
+				{ "slug": "text-light", "name": "Text Light", "color": "#F3E9DF" },
+				{ "slug": "accent-6", "name": "Muted Light", "color": "#B3A398" },
+				{ "slug": "accent-1", "name": "Rose Gold", "color": "#D9A47E" }
+			]
+		},
+		"layout": {
+			"wideSize": "1280px"
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"slug": "big-shoulders-display",
+					"name": "Big Shoulders Display",
+					"fontFamily": "\"Big Shoulders Display\", \"Arial Narrow\", sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Big Shoulders Display",
+							"fontStyle": "normal",
+							"fontWeight": "800",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/big-shoulders-display/big-shoulders-display-800.woff2" ]
+						}
+					]
+				},
+				{
+					"slug": "instrument-serif",
+					"name": "Instrument Serif",
+					"fontFamily": "\"Instrument Serif\", Georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "Instrument Serif",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/instrument-serif/instrument-serif-regular.woff2" ]
+						},
+						{
+							"fontFamily": "Instrument Serif",
+							"fontStyle": "italic",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/instrument-serif/instrument-serif-italic.woff2" ]
+						}
+					]
+				},
+				{
+					"slug": "dm-sans",
+					"name": "DM Sans",
+					"fontFamily": "\"DM Sans\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "DM Sans",
+							"fontStyle": "normal",
+							"fontWeight": "400 700",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/dm-sans/dm-sans-variable.woff2" ]
+						},
+						{
+							"fontFamily": "DM Sans",
+							"fontStyle": "italic",
+							"fontWeight": "400 700",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/dm-sans/dm-sans-variable-italic.woff2" ]
+						}
+					]
+				},
+				{
+					"slug": "fira-code",
+					"name": "Monospace",
+					"fontFamily": "ui-monospace, SFMono-Regular, Consolas, \"Liberation Mono\", monospace"
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|dm-sans",
+			"fontWeight": "400"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|big-shoulders-display",
+					"fontWeight": "800",
+					"textTransform": "uppercase",
+					"letterSpacing": "0.01em"
+				}
+			},
+			"h6": {
+				"typography": {
+					"fontWeight": "800"
+				}
+			}
+		}
+	}
+}
