@@ -1,6 +1,9 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
+	"customTemplates": [
+		{ "name": "page-full-width", "title": "Full width (no title)", "postTypes": [ "page" ] }
+	],
 	"settings": {
 		"color": {
 			"palette": [

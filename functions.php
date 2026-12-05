@@ -82,6 +82,52 @@ function michelles_site_title_lockup( $block_content, $block ) {
 add_filter( 'render_block_core/site-title', 'michelles_site_title_lockup', 10, 2 );
 
 /**
+ * Add a "Menu" category to the pattern inserter for the menu-page sections.
+ */
+function michelles_register_pattern_categories() {
+	register_block_pattern_category(
+		'michelles-menu',
+		array( 'label' => __( 'Menu', 'michelles-on-the-beach' ) )
+	);
+}
+add_action( 'init', 'michelles_register_pattern_categories' );
+
+/**
+ * Print the block markup for one menu line: dish name, dotted leader, price, optional description.
+ *
+ * Used by the menu patterns so every line has the same editable block structure.
+ *
+ * @param string $name  Dish name.
+ * @param string $price Price text, e.g. "$38" or "MP".
+ * @param string $desc  Short description; empty for none.
+ * @param string $tone  'light' or 'dark' section background.
+ */
+function michelles_the_menu_item( $name, $price, $desc = '', $tone = 'light' ) {
+	$price_color = 'dark' === $tone ? 'accent-1' : 'accent-3';
+	$desc_color  = 'dark' === $tone ? 'text-soft' : 'accent-4';
+	?>
+<!-- wp:group {"className":"michelles-menu-item","style":{"spacing":{"blockGap":"0.375rem"}},"layout":{"type":"flow"}} -->
+<div class="wp-block-group michelles-menu-item"><!-- wp:group {"className":"michelles-leader","style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group michelles-leader"><!-- wp:heading {"level":3,"className":"michelles-serif-heading","style":{"typography":{"fontSize":"1.625rem","lineHeight":"1.2"}}} -->
+<h3 class="wp-block-heading michelles-serif-heading" style="font-size:1.625rem;line-height:1.2"><?php echo esc_html( $name ); ?></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"michelles-price","textColor":"<?php echo esc_attr( $price_color ); ?>"} -->
+<p class="michelles-price has-<?php echo esc_attr( $price_color ); ?>-color has-text-color"><?php echo esc_html( $price ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+	<?php if ( '' !== $desc ) : ?>
+
+<!-- wp:paragraph {"textColor":"<?php echo esc_attr( $desc_color ); ?>","style":{"typography":{"fontSize":"0.9375rem","lineHeight":"1.6"}}} -->
+<p class="has-<?php echo esc_attr( $desc_color ); ?>-color has-text-color" style="font-size:0.9375rem;line-height:1.6"><?php echo esc_html( $desc ); ?></p>
+<!-- /wp:paragraph -->
+	<?php endif; ?>
+</div>
+<!-- /wp:group -->
+	<?php
+}
+
+/**
  * Load the child stylesheet in the block editor so patterns preview as they render.
  */
 function michelles_editor_styles() {

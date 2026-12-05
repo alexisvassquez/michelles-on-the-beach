@@ -245,3 +245,66 @@ Text Domain:       michelles-on-the-beach
 	color: var(--wp--preset--color--ink);
 	background-color: var(--wp--preset--color--accent-5);
 }
+
+/* ---------- Full-width pages (Menu, etc.) ---------- */
+
+/* Page sections butt together like the home page's. */
+.michelles-full-width .wp-block-post-content > * {
+	margin-block: 0;
+}
+
+/* ---------- Menu ---------- */
+
+/* Section jump links: outline chips with a 44px touch target. */
+.michelles-chips .wp-block-button__link {
+	padding: 0.8125rem 1.25rem;
+	color: var(--wp--preset--color--contrast);
+	border: 1px solid var(--wp--preset--color--accent-6);
+	font-size: 0.8125rem;
+	letter-spacing: 0.14em;
+}
+
+.michelles-chips .wp-block-button__link:hover,
+.michelles-chips .wp-block-button__link:focus-visible {
+	color: var(--wp--preset--color--text-light);
+	background-color: var(--wp--preset--color--accent-3);
+	border-color: var(--wp--preset--color--accent-3);
+}
+
+/* Menu line: dish name, dotted leader, price on one baseline. */
+.michelles-menu-item > * {
+	margin-block: 0;
+}
+
+.michelles-leader {
+	align-items: baseline;
+}
+
+.michelles-leader > .wp-block-heading {
+	display: flex;
+	flex: 1 1 auto;
+	align-items: baseline;
+	gap: 0.75rem;
+	min-width: 0;
+	margin: 0;
+}
+
+.michelles-leader > .wp-block-heading::after {
+	content: "";
+	flex: 1 1 1.5rem;
+	border-bottom: 1px dotted currentColor;
+	opacity: 0.35;
+	transform: translateY(-0.375rem);
+}
+
+.michelles-price {
+	margin: 0;
+	font-size: 1rem;
+	font-weight: 500;
+	white-space: nowrap;
+}
+
+/* Steak card price sits at the bottom whatever the note length. */
+.michelles-steak-card > :last-child {
+	margin-top: auto;
+}
