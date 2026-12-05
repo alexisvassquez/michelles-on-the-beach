@@ -52,7 +52,7 @@ $michelles_cards = array(
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover -->
 
-<!-- wp:group {"style":{"spacing":{"padding":{"top":"2.25rem","bottom":"2.25rem","left":"2.25rem","right":"2.25rem"},"blockGap":"0.875rem"}},"layout":{"type":"flow"}} -->
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2.25rem","bottom":"2.25rem","left":"2.25rem","right":"2.25rem"},"blockGap":"0.875rem"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group" style="padding-top:2.25rem;padding-right:2.25rem;padding-bottom:2.25rem;padding-left:2.25rem"><!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"2.75rem","lineHeight":"1"}}} -->
 <h3 class="wp-block-heading" style="font-size:2.75rem;line-height:1"><?php echo esc_html( $michelles_card['title'] ); ?></h3>
 <!-- /wp:heading -->

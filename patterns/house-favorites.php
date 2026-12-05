@@ -27,7 +27,7 @@ $michelles_arrow = '<svg aria-hidden="true" focusable="false" width="20" height=
 ?>
 <!-- wp:group {"tagName":"section","align":"full","className":"michelles-carousel","backgroundColor":"ink-2","textColor":"text-light","style":{"border":{"top":{"color":"var:preset|color|rule-dark","width":"1px"},"bottom":{"color":"var:preset|color|rule-dark","width":"1px"}},"spacing":{"padding":{"top":"7rem","bottom":"7rem"},"blockGap":"3rem"}},"layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull michelles-carousel has-text-light-color has-ink-2-background-color has-text-color has-background" style="border-top-color:var(--wp--preset--color--rule-dark);border-top-width:1px;border-bottom-color:var(--wp--preset--color--rule-dark);border-bottom-width:1px;padding-top:7rem;padding-bottom:7rem"><!-- wp:group {"align":"wide","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
-<div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"flow"}} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"michelles-eyebrow","textColor":"accent-1"} -->
 <p class="michelles-eyebrow has-accent-1-color has-text-color"><?php esc_html_e( 'From the kitchen & the bar', 'michelles-on-the-beach' ); ?></p>
 <!-- /wp:paragraph -->
@@ -51,7 +51,7 @@ $michelles_arrow = '<svg aria-hidden="true" focusable="false" width="20" height=
 <!-- wp:group {"align":"wide","className":"michelles-carousel__track","style":{"spacing":{"blockGap":"1.5rem"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group alignwide michelles-carousel__track">
 <?php foreach ( $michelles_dishes as $michelles_dish ) : ?>
-<!-- wp:group {"tagName":"article","className":"michelles-dish","style":{"border":{"top":{"color":"var:preset|color|accent-3","width":"2px"}},"spacing":{"padding":{"top":"1.25rem"},"blockGap":"1rem"}},"layout":{"type":"flow"}} -->
+<!-- wp:group {"tagName":"article","className":"michelles-dish","style":{"border":{"top":{"color":"var:preset|color|accent-3","width":"2px"}},"spacing":{"padding":{"top":"1.25rem"},"blockGap":"1rem"}},"layout":{"type":"default"}} -->
 <article class="wp-block-group michelles-dish" style="border-top-color:var(--wp--preset--color--accent-3);border-top-width:2px;padding-top:1.25rem"><!-- wp:cover {"dimRatio":0,"overlayColor":"ink-2","isUserOverlayColor":true,"minHeight":340,"minHeightUnit":"px","isDark":true,"className":"michelles-photo","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover michelles-photo" style="min-height:340px"><span aria-hidden="true" class="wp-block-cover__background has-ink-2-background-color has-background-dim-0 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"align":"center","textColor":"accent-6","fontSize":"small"} -->
 <p class="has-text-align-center has-accent-6-color has-text-color has-small-font-size"><?php echo esc_html( $michelles_dish[2] ); ?></p>

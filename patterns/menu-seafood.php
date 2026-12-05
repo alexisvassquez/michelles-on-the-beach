@@ -25,7 +25,7 @@ $michelles_items = array(
 );
 ?>
 <!-- wp:group {"tagName":"section","anchor":"seafood","align":"full","backgroundColor":"accent-2","textColor":"contrast","style":{"spacing":{"padding":{"top":"6rem","bottom":"6rem"},"blockGap":"2.75rem"}},"layout":{"type":"constrained"}} -->
-<section id="seafood" class="wp-block-group alignfull has-contrast-color has-accent-2-background-color has-text-color has-background" style="padding-top:6rem;padding-bottom:6rem"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"flow"}} -->
+<section id="seafood" class="wp-block-group alignfull has-contrast-color has-accent-2-background-color has-text-color has-background" style="padding-top:6rem;padding-bottom:6rem"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide"><!-- wp:paragraph {"className":"michelles-eyebrow","textColor":"accent-3"} -->
 <p class="michelles-eyebrow has-accent-3-color has-text-color"><?php esc_html_e( 'From the water', 'michelles-on-the-beach' ); ?></p>
 <!-- /wp:paragraph -->

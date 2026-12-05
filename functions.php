@@ -106,7 +106,7 @@ function michelles_the_menu_item( $name, $price, $desc = '', $tone = 'light' ) {
 	$price_color = 'dark' === $tone ? 'accent-1' : 'accent-3';
 	$desc_color  = 'dark' === $tone ? 'text-soft' : 'accent-4';
 	?>
-<!-- wp:group {"className":"michelles-menu-item","style":{"spacing":{"blockGap":"0.375rem"}},"layout":{"type":"flow"}} -->
+<!-- wp:group {"className":"michelles-menu-item","style":{"spacing":{"blockGap":"0.375rem"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group michelles-menu-item"><!-- wp:group {"className":"michelles-leader","style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group michelles-leader"><!-- wp:heading {"level":3,"className":"michelles-serif-heading","style":{"typography":{"fontSize":"1.625rem","lineHeight":"1.2"}}} -->
 <h3 class="wp-block-heading michelles-serif-heading" style="font-size:1.625rem;line-height:1.2"><?php echo esc_html( $name ); ?></h3>

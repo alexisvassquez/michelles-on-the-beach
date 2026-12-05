@@ -29,7 +29,7 @@ $michelles_addons = array(
 ?>
 <!-- wp:group {"tagName":"section","anchor":"steaks","align":"full","backgroundColor":"mahogany","textColor":"text-light","style":{"spacing":{"padding":{"top":"6rem","bottom":"6rem"},"blockGap":"2.75rem"}},"layout":{"type":"constrained"}} -->
 <section id="steaks" class="wp-block-group alignfull has-text-light-color has-mahogany-background-color has-text-color has-background" style="padding-top:6rem;padding-bottom:6rem"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":{"top":"1rem","left":"3rem"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
-<div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"flow"}} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"michelles-eyebrow","textColor":"accent-1"} -->
 <p class="michelles-eyebrow has-accent-1-color has-text-color"><?php esc_html_e( 'USDA Prime', 'michelles-on-the-beach' ); ?></p>
 <!-- /wp:paragraph -->
