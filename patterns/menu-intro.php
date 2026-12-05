@@ -3,21 +3,19 @@
  * Title: Menu intro
  * Slug: michelles-on-the-beach/menu-intro
  * Categories: michelles-menu
- * Keywords: menu, title, section navigation
+ * Keywords: menu, title, tabs, lunch, dinner, bar
  * Viewport Width: 1440
- * Description: Ivory intro with the "The menu" title and links that jump to each menu section.
+ * Description: Ivory intro with the "The menu" title and the Lunch / Dinner / Bar tabs. Each tab links to a menu panel with the same anchor.
  *
  * @package michelles-on-the-beach
  */
 
 defined( 'ABSPATH' ) || exit;
 
-$michelles_sections = array(
-	'raw-bar' => __( 'Raw bar', 'michelles-on-the-beach' ),
-	'steaks'  => __( 'Prime steaks', 'michelles-on-the-beach' ),
-	'seafood' => __( 'Lobster & seafood', 'michelles-on-the-beach' ),
-	'sides'   => __( 'Starters & sides', 'michelles-on-the-beach' ),
-	'bar'     => __( 'Cocktails & wine', 'michelles-on-the-beach' ),
+$michelles_tabs = array(
+	'lunch'  => __( 'Lunch', 'michelles-on-the-beach' ),
+	'dinner' => __( 'Dinner', 'michelles-on-the-beach' ),
+	'bar'    => __( 'Bar', 'michelles-on-the-beach' ),
 );
 ?>
 <!-- wp:group {"tagName":"section","align":"full","backgroundColor":"accent-2","textColor":"contrast","style":{"border":{"bottom":{"color":"var:preset|color|rule-light","width":"1px"}},"spacing":{"padding":{"top":"6rem","bottom":"3.5rem"},"blockGap":"1.75rem"}},"layout":{"type":"constrained"}} -->
@@ -29,9 +27,9 @@ $michelles_sections = array(
 <h1 class="wp-block-heading alignwide" style="font-size:clamp(4rem, 10vw, 8.75rem);line-height:0.9"><?php esc_html_e( 'The menu', 'michelles-on-the-beach' ); ?></h1>
 <!-- /wp:heading -->
 
-<!-- wp:buttons {"align":"wide","className":"michelles-chips","style":{"spacing":{"blockGap":"0.75rem"}}} -->
-<div class="wp-block-buttons alignwide michelles-chips">
-<?php foreach ( $michelles_sections as $michelles_anchor => $michelles_label ) : ?>
+<!-- wp:buttons {"align":"wide","className":"michelles-chips michelles-tablist","style":{"spacing":{"blockGap":"0.75rem"}}} -->
+<div class="wp-block-buttons alignwide michelles-chips michelles-tablist">
+<?php foreach ( $michelles_tabs as $michelles_anchor => $michelles_label ) : ?>
 <!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#<?php echo esc_attr( $michelles_anchor ); ?>"><?php echo esc_html( $michelles_label ); ?></a></div>
 <!-- /wp:button -->

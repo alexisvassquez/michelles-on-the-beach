@@ -43,6 +43,26 @@ function michelles_enqueue_carousel() {
 add_action( 'wp_enqueue_scripts', 'michelles_enqueue_carousel' );
 
 /**
+ * Enqueue the Lunch / Dinner / Bar tab script on pages whose content has menu tab panels.
+ */
+function michelles_enqueue_menu_tabs() {
+	if ( ! is_singular() || false === strpos( (string) get_post_field( 'post_content' ), 'michelles-tab-panel' ) ) {
+		return;
+	}
+	wp_enqueue_script(
+		'michelles-menu-tabs',
+		get_stylesheet_directory_uri() . '/assets/js/menu-tabs.js',
+		array(),
+		wp_get_theme()->get( 'Version' ),
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
+	);
+}
+add_action( 'wp_enqueue_scripts', 'michelles_enqueue_menu_tabs' );
+
+/**
  * Register the "Lockup" style for the Site Title block.
  */
 function michelles_register_block_styles() {

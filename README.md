@@ -55,6 +55,7 @@ patterns/
 assets/
   fonts/                Self-hosted woff2 (Big Shoulders Display, Instrument Serif, DM Sans)
   js/carousel.js        Prev/next buttons for the carousel (front page only)
+  js/menu-tabs.js       Lunch / Dinner / Bar tabs (pages with menu tab panels only)
 docs/mockups/           Approved HTML mockups — reference only, not loaded by WordPress
 ```
 

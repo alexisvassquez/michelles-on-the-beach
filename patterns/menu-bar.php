@@ -17,8 +17,8 @@ $michelles_lists = array(
 	__( 'Wine by the glass', 'michelles-on-the-beach' ) => array( '[Cabernet]', '[Red]', '[Chardonnay]', '[Sparkling]' ),
 );
 ?>
-<!-- wp:group {"tagName":"section","anchor":"bar","align":"full","backgroundColor":"accent-5","textColor":"contrast","style":{"spacing":{"padding":{"top":"5.5rem","bottom":"5.5rem"}}},"layout":{"type":"constrained"}} -->
-<section id="bar" class="wp-block-group alignfull has-contrast-color has-accent-5-background-color has-text-color has-background" style="padding-top:5.5rem;padding-bottom:5.5rem"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":{"top":"4rem","left":"6rem"}}},"layout":{"type":"grid","minimumColumnWidth":"26rem"}} -->
+<!-- wp:group {"tagName":"section","anchor":"cocktails","align":"full","backgroundColor":"accent-5","textColor":"contrast","style":{"spacing":{"padding":{"top":"5.5rem","bottom":"5.5rem"}}},"layout":{"type":"constrained"}} -->
+<section id="cocktails" class="wp-block-group alignfull has-contrast-color has-accent-5-background-color has-text-color has-background" style="padding-top:5.5rem;padding-bottom:5.5rem"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":{"top":"4rem","left":"6rem"}}},"layout":{"type":"grid","minimumColumnWidth":"26rem"}} -->
 <div class="wp-block-group alignwide">
 <?php foreach ( $michelles_lists as $michelles_title => $michelles_list ) : ?>
 <!-- wp:group {"style":{"spacing":{"blockGap":"1.5rem"}},"layout":{"type":"default"}} -->

@@ -308,3 +308,23 @@ Text Domain:       michelles-on-the-beach
 .michelles-steak-card > :last-child {
 	margin-top: auto;
 }
+
+/* Lunch / Dinner / Bar tabs: the selected tab is filled maroon. */
+.michelles-tablist .wp-block-button__link[aria-selected="true"] {
+	color: var(--wp--preset--color--text-light);
+	background-color: var(--wp--preset--color--accent-3);
+	border-color: var(--wp--preset--color--accent-3);
+}
+
+/* Tab panels: sections inside butt together; hidden panels stay hidden despite the group's display. */
+.michelles-tab-panel > * {
+	margin-block: 0;
+}
+
+.michelles-tab-panel[hidden] {
+	display: none;
+}
+
+.michelles-tab-panel:focus {
+	outline: none;
+}

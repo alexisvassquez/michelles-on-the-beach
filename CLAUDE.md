@@ -57,7 +57,7 @@ Mockups live in `docs/mockups/` (home page: `Mahogany-Home.dc.html`). Keep them 
 
 - Home, Menu, About, Gallery, Contact.
   - Home: hero, hours/location/phone strip, "Land & sea" two-card section, house-favorites carousel (CSS scroll-snap + prev/next buttons), about teaser, maroon reservation band, footer.
-  - Menu: section nav, raw bar, USDA Prime steak cards (cut, oz, price), lobster & seafood, starters/sides, cocktails/wine, advisory band.
+  - Menu: Lunch / Dinner / Bar tabs (`assets/js/menu-tabs.js`; tabs are `.michelles-tablist` links to `.michelles-tab-panel` groups, plain jump links without JS). Lunch panel; Dinner panel = section nav, raw bar, USDA Prime steak cards (cut, oz, price), lobster & seafood, starters/sides; Bar panel = cocktails/wine; advisory band below all tabs.
   - NAP (name, address, phone) must match the Google Business Profile exactly.
 
 ## Environment
