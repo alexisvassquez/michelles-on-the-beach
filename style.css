@@ -2,7 +2,7 @@
 Theme Name:        Michelle's on the Beach
 Description:       Child theme of Twenty Twenty-Five for a steak, lobster, and seafood restaurant and bar.
 Template:          twentytwentyfive
-Version:           0.1.2
+Version:           0.1.3
 Requires at least: 6.7
 Requires PHP:      7.4
 License:           GNU General Public License v2 or later
@@ -122,6 +122,11 @@ Text Domain:       michelles-on-the-beach
 	font-weight: 400;
 	letter-spacing: normal;
 	text-transform: none;
+}
+
+/* "© Name. All rights reserved." The period follows the site title, so a rename in Settings keeps it. */
+.michelles-copyright::after {
+	content: ".";
 }
 
 /* ---------- Header ---------- */
