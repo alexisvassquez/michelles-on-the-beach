@@ -3,9 +3,9 @@
  * Title: Land & sea
  * Slug: michelles-on-the-beach/land-and-sea
  * Categories: featured, columns
- * Keywords: steak, seafood, lobster, cards, land and sea
+ * Keywords: steak, seafood, lobster, pasta, cards, land and sea
  * Viewport Width: 1440
- * Description: Ivory section with a serif heading and two photo cards: steaks (mahogany) and lobster & seafood (maroon).
+ * Description: Ivory section with a serif heading and three photo cards: steaks (mahogany), lobster & seafood (maroon) and pasta (ink).
  *
  * @package michelles-on-the-beach
  */
@@ -27,6 +27,14 @@ $michelles_cards = array(
 		'title' => __( 'Lobster & Seafood', 'michelles-on-the-beach' ),
 		'text'  => __( '[A sentence on the seafood: lobster, snow crab legs, raw bar, fresh catch.]', 'michelles-on-the-beach' ),
 		'link'  => __( 'See the seafood →', 'michelles-on-the-beach' ),
+		'url'   => home_url( '/menu/#seafood' ),
+	),
+	array(
+		'bg'    => 'ink-2',
+		'photo' => __( 'Photo: a plate of pasta', 'michelles-on-the-beach' ),
+		'title' => __( 'Pasta', 'michelles-on-the-beach' ),
+		'text'  => __( 'Classic pastas, from slow-simmered meat sauces to seafood favorites. Comforting, generous, and made to share.', 'michelles-on-the-beach' ),
+		'link'  => __( 'See the pastas →', 'michelles-on-the-beach' ),
 		'url'   => home_url( '/menu/#seafood' ),
 	),
 );
